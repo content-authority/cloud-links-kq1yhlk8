@@ -1,0 +1,9 @@
+/* TEAM */
+Company: m-Barq
+Website: https://m-barq.com/
+Location: Singapore, Singapore
+
+//* SITE */
+Published: 2026-12-15
+Language: English
+Doctype: HTML5
